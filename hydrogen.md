@@ -1,3 +1,3 @@
-An interactive command-line tool to perform alterations and configurations on WSO2 packs.
+An interactive Command-Line tool to perform alterations and configurations on WSO2 Packs.
 
 [ ✏️ Under Progress ]
