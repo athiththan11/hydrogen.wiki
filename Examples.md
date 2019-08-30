@@ -1,0 +1,62 @@
+## Datasource
+
+### datasource:is
+
+<br />
+
+#### Example 01 : Replace H2 Database with Postgres
+
+When you need to configure **WSO2 Identity Server v5.7.0** pack with **`Postgres`** by replacing the default shipped H2 Carbon database
+  1.  Download and extract a fresh pack of `wso2is-5.7.0`
+  2.  Open a terminal and navigate to the root of the extracted WSO2 IS pack
+  3.  Execute the following
+      ```shell
+      # inside wso2is-5.7.0
+      hydrogen datasource:is --replace --datasource postgres --version 5.7
+      ```
+
+<br />
+
+#### Example 02 : Replace H2 Database with Postgres (Container Support)
+
+When you need to configure **WSO2 Identity Server v5.7.0** pack with **`Postgres`** by replacing the default shipped H2 Carbon database and also to generate a Docker container for Postgre with databases
+
+> **NOTE**: The latest release of **hydrogen** can pull Postgre Docker image from DockerHub if none exists. As well as, the latest release only supports `Postgres` to generate databases.
+
+  1.  Download and extract a fresh pack of `wso2is-5.7.0`
+  2.  Start the Docker service in your environment (if you don't have Docker installed, install Docker before executing the command to work without any errors)
+  3.  Open a terminal and navigate to the root of the extracted WSO2 IS pack
+  4.  Execute the following
+      ```shell
+      # inside wso2is-5.7
+      hydrogen datasource:is --replace --datasource postgres --version 5.7 --container --generate
+      ```
+The above command will create a `Postgres` Docker container with a random name (an animal name) including the databases and tables.
+
+<br />
+
+## Distribute
+
+### distribute:am
+
+<br />
+
+#### Example 01 : 5 Node Setup
+
+When you need to configure a 5 node distributed setup with **WSO2 API Manager v2.6.0** pack
+  1.  Download and extract a fresh pack of `wso2am-2.6.0` inside a new directory (only the extracted WSO2 API Manager pack)
+      ```tree
+      - MyNewFolder
+      |- wso2am-2.6
+      ```
+  2.  Open a terminal and navigate to the parent folder of the extracted WSO2 APIM pack
+  3.  Execute the following
+      ```shell
+      # inside MyNewFolder
+      hydrogen distribute:am --distributed --version 2.6
+      ```
+The above command will create a new folder named `distributed` and places all configured 5 nodes within it.
+
+<br />
+
+[ ✏️ Under Progress ]
