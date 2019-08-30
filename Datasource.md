@@ -1,5 +1,5 @@
 Datasource commands are used to configure and alter WSO2 packs to work with other supported databases. The Datasource command has the following child commands to perform configuration changes based on WSO2 products ...
-* [datasource:is](#datasource:is)
+* [datasource:is](#datasourceis)
 
 <br />
 
