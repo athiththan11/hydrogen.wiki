@@ -7,6 +7,7 @@
 #### Example 01 : Replace H2 Database with Postgres
 
 When you need to configure **WSO2 Identity Server v5.7.0** pack with **`Postgres`** by replacing the default shipped H2 Carbon database
+
   1.  Download and extract a fresh pack of `wso2is-5.7.0`
   2.  Open a terminal and navigate to the root of the extracted WSO2 IS pack
   3.  Execute the following
@@ -31,6 +32,7 @@ When you need to configure **WSO2 Identity Server v5.7.0** pack with **`Postgres
       # inside wso2is-5.7.0
       hydrogen datasource:is --replace --datasource postgres --version 5.7 --container --generate
       ```
+
 The above command will create a `Postgres` Docker container with a random name (an animal name) including the databases and tables.
 
 <br />
@@ -44,6 +46,7 @@ The above command will create a `Postgres` Docker container with a random name (
 #### Example 01 : 5 Node Setup
 
 When you need to configure a 5 node distributed setup with **WSO2 API Manager v2.6.0** pack
+
   1.  Download and extract a fresh pack of `wso2am-2.6.0` inside a new directory (only the extracted WSO2 API Manager pack)
       ```tree
       - MyNewFolder
@@ -55,6 +58,7 @@ When you need to configure a 5 node distributed setup with **WSO2 API Manager v2
       # inside MyNewFolder
       hydrogen distribute:am --distributed --version 2.6
       ```
+
 The above command will create a new folder named `distributed` and places all configured 5 nodes within it.
 
 <br />
@@ -62,6 +66,7 @@ The above command will create a new folder named `distributed` and places all co
 #### Example 02 : Publish through Multiple Gateway
 
 When you need to configure **WSO2 API Manager v2.6.0** pack for [`Publish through Multiple-Gateway`](https://docs.wso2.com/display/AM260/Publish+through+Multiple+API+Gateways) setup.
+
   1.  Download and extract a fresh pack of `wso2am-2.6.0` inside a new directory (only the extracted WSO2 API Manager pack)
       ```tree
       - MyNewFolder
@@ -73,6 +78,7 @@ When you need to configure **WSO2 API Manager v2.6.0** pack for [`Publish throug
       # inside MyNewFolder
       hydrogen distribute:am --multiple-gateway --version 2.6
       ```
+
 The above command will create a new folder named `distributed` and places all configured nodes within it.
 
 <br />
@@ -80,6 +86,7 @@ The above command will create a new folder named `distributed` and places all co
 #### Example 03 : IS as Key Manager
 
 When you need to configure **WSO2 API Manager v2.6.0** with **WSO2 IS-KM v5.7.0**
+
   1.  Download and extract both `wso2am-2.6.0` and `wso2is-km-5.7.0` inside a new directory (only the extracted WSO2 APIM pack & the IS-KM pack)
       ```tree
       - MyNewFolder
