@@ -115,9 +115,9 @@ The above command will create a `Postgres` Docker container with a random name (
 
 <br />
 
-#### Example 01 : 5 Node Setup
+#### Example 01 : 5 Node Distributed Setup with Postgres
 
-When you need to configure a 5 node distributed setup with **WSO2 API Manager v2.6.0** pack
+When you need to configure a 5 node distributed setup with **WSO2 API Manager v2.6.0** pack and **`Postgres`** datasource
 
   1. Download and extract a fresh pack of `wso2am-2.6.0` inside a new directory (only the extracted WSO2 API Manager pack)
      
@@ -131,14 +131,38 @@ When you need to configure a 5 node distributed setup with **WSO2 API Manager v2
 
      ```shell
      # inside MyNewFolder
-     hydrogen distribute:am --distributed --version 2.6
+     hydrogen distribute:am --distributed --version 2.6 --datasource postgres
      ```
 
 The above command will create a new folder named `distributed` and places all configured 5 nodes within it.
 
 <br />
 
-#### Example 02 : Publish through Multiple Gateway
+#### Example 02 : 5 Node Distributed Setup with Postgres (Container Support)
+
+When you need to configure a 5 node distributed setup with **WSO2 API Manager v2.6.0** pack and also to generate a Docker container for **`Postgres`** datasource
+
+  1. Start the Docker service in your environment (if you don't have Docker installed, install Docker before exeucting the command to work without any errors)
+  2. Download and extract a fresh pack of `wso2am-2.6.0` inside a new directory (only the extracted WSO2 API Manager pack)
+     
+     ```tree
+     - MyNewFolder
+         |- wso2am-2.6.0
+     ```
+
+  3. Open a terminal and navigate to the parent folder of the extracted WSO2 APIM pack
+  4. Execute the following
+
+     ```shell
+     # inside MyNewFolder
+     hydrogen distribute:am --distributed --version 2.6 --datasource postgres --container --generate
+     ```
+
+The above command will create a new folder named `distributed` and places all configured 5 nodes within it and also generates a Docker container for the `Postgres` datasource.
+
+<br />
+
+#### Example 03 : Publish through Multiple Gateway
 
 When you need to configure **WSO2 API Manager v2.6.0** pack for [`Publish through Multiple-Gateway`](https://docs.wso2.com/display/AM260/Publish+through+Multiple+API+Gateways) setup.
 
@@ -161,7 +185,7 @@ The above command will create a new folder named `distributed` and places all co
 
 <br />
 
-#### Example 03 : IS as Key Manager with Postgres
+#### Example 04 : IS as Key Manager with Postgres
 
 When you need to configure **WSO2 API Manager v2.6.0** with **WSO2 IS-KM v5.7.0** and **`Postgres`** datasource
 
@@ -183,7 +207,7 @@ When you need to configure **WSO2 API Manager v2.6.0** with **WSO2 IS-KM v5.7.0*
 
 <br />
 
-#### Example 04 : IS as Key Manager with Postgres (Container Support)
+#### Example 05 : IS as Key Manager with Postgres (Container Support)
 
 When you need to configure **WSO2 API Manager v2.6.0** with **WSO2 IS-KM v5.7.0** and also to generate a Docker container for **`Postgres`** datasource
 
